@@ -2,6 +2,7 @@
 
 **Basics**
 - How to use LocalAuthority
+- Examples
 
 **Advanced**
 - How LocalAuthority works
